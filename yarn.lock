@@ -79,6 +79,47 @@
   resolved "https://registry.yarnpkg.com/@humanwhocodes/object-schema/-/object-schema-1.2.1.tgz#b520529ec21d8e5945a1851dfd1c32e94e39ff45"
   integrity sha512-ZnQMnLV4e7hDlUvw8H+U8ASL02SS2Gn6+9Ac3wGGLIe7+je2AeAOxPY+izIPJDfFDb7eDjev0Us8MO1iFRN8hA==
 
+"@inversifyjs/common@2.0.3":
+  version "2.0.3"
+  resolved "https://registry.yarnpkg.com/@inversifyjs/common/-/common-2.0.3.tgz#b2aa8b956661380e8ea73b5e2e21b8a7d7eb8b28"
+  integrity sha512-3epgNbpj4orh/c4I+4dtM1MYnUpeO/Bx9TAtsVxvejt1o38nszkinkY1N3/a3z39CQ5Uzew4sChNqtFGiPpCqw==
+
+"@inversifyjs/container@3.2.1":
+  version "3.2.1"
+  resolved "https://registry.yarnpkg.com/@inversifyjs/container/-/container-3.2.1.tgz#7a183d761638770f5da389b7ca5e7fcd86d411a9"
+  integrity sha512-jKJR06tNwv8jmUkktF/KCuzwK8Cm1uIjBA2fKK9evUIeLdL274B4ACBE0SCFNqvnaa8IpW2gWe7MLtP/vbpj1g==
+  dependencies:
+    "@inversifyjs/common" "2.0.3"
+    "@inversifyjs/core" "15.1.1"
+    "@inversifyjs/plugin" "0.3.3"
+    "@inversifyjs/reflect-metadata-utils" "1.5.2"
+
+"@inversifyjs/core@15.1.1":
+  version "15.1.1"
+  resolved "https://registry.yarnpkg.com/@inversifyjs/core/-/core-15.1.1.tgz#8a1b9e54cf177f8d9d6b457f69e87c61b0553625"
+  integrity sha512-Whr43dsVystWxTWZfX5xB3Wecr6Dy1nUrzr3gT+9EsNf7OOT2y59FnK/WHHtalwTouktFxUAb5E9ipmoEnGf/g==
+  dependencies:
+    "@inversifyjs/common" "2.0.3"
+    "@inversifyjs/prototype-utils" "0.2.3"
+    "@inversifyjs/reflect-metadata-utils" "1.5.2"
+
+"@inversifyjs/plugin@0.3.3":
+  version "0.3.3"
+  resolved "https://registry.yarnpkg.com/@inversifyjs/plugin/-/plugin-0.3.3.tgz#b9acec527c1ee33d770aa39ebfdc19fc65589910"
+  integrity sha512-J/BsFLXyWg3k4M9kK9YmTFhKlymAB5BT1SUM8xuGMEQTscaIG3R43yLL8ajCAiXUpqwNfRSNNCkH8nkJ3TInmg==
+
+"@inversifyjs/prototype-utils@0.2.3":
+  version "0.2.3"
+  resolved "https://registry.yarnpkg.com/@inversifyjs/prototype-utils/-/prototype-utils-0.2.3.tgz#21058e11742beb1bef34854b1014f9bf67be7fdd"
+  integrity sha512-00ni5i3AaBXKGir08ucNz7IgE3hLISkjyCMtK25Q2twmE2May05DXfAgXc43VbgFexqeubDuTnJ179on6gpeew==
+  dependencies:
+    "@inversifyjs/common" "2.0.3"
+
+"@inversifyjs/reflect-metadata-utils@1.5.2":
+  version "1.5.2"
+  resolved "https://registry.yarnpkg.com/@inversifyjs/reflect-metadata-utils/-/reflect-metadata-utils-1.5.2.tgz#af43021617324509031fae791f1e2ca785038121"
+  integrity sha512-mfgrGQWG5yOzrZnn6wNz6VAYl5zEivJDYy1kOylSpfflOjYEAX4SqFbZ7r31cpHO5f8RsQDBhndVp/fFl8ehQw==
+
 "@nodelib/fs.scandir@2.1.5":
   version "2.1.5"
   resolved "https://registry.yarnpkg.com/@nodelib/fs.scandir/-/fs.scandir-2.1.5.tgz#7619c2eb21b25483f6d167548b4cfd5a7488c3d5"
@@ -996,10 +1037,14 @@ inversify-inject-decorators@^3.1.0:
   resolved "https://registry.yarnpkg.com/inversify-inject-decorators/-/inversify-inject-decorators-3.1.0.tgz#d9941080bad77cec8a65ee29d905e4d5d73e1e95"
   integrity sha512-/seBlVp5bXrLQS3DpKEmlgeZL6C7Tf/QITd+IMQrbBBGuCbxb7k3hRAWu9XSreNpFzLgSboz3sClLSEmGwHphw==
 
-inversify@^6.0.1:
-  version "6.0.1"
-  resolved "https://registry.yarnpkg.com/inversify/-/inversify-6.0.1.tgz#b20d35425d5d8c5cd156120237aad0008d969f02"
-  integrity sha512-B3ex30927698TJENHR++8FfEaJGqoWOgI6ZY5Ht/nLUsFCwHn6akbwtnUAPCgUepAnTpe2qHxhDNjoKLyz6rgQ==
+inversify@^8.3.1:
+  version "8.3.1"
+  resolved "https://registry.yarnpkg.com/inversify/-/inversify-8.3.1.tgz#265e4b3e7144c0b5dd836ac3d3a35568936e51f6"
+  integrity sha512-qGKr0N7R3PH5X4DUS3HR/Rr0ItBi8p1QKe7r3X4wDm1BHlT3kfj10c3LI1HspDojbfainT0+DYMKu0qp4oAZ8Q==
+  dependencies:
+    "@inversifyjs/common" "2.0.3"
+    "@inversifyjs/container" "3.2.1"
+    "@inversifyjs/core" "15.1.1"
 
 is-bigint@^1.0.1:
   version "1.0.2"
